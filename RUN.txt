@@ -1,0 +1,198 @@
+OS: Windows 11 / AMD64
+Working directory: extracted PRESS_02_Delivery.zip
+
+$ blender --version
+Blender 5.3.1
+	build date: 2026-12-08
+	build time: 02:50:58
+	build commit date: 2026-12-07
+	build commit time: 15:20
+	build hash: 6dba84d904e6
+	build branch: blender-v5.3-release
+	build platform: Windows
+	build type: Release
+	build c flags:  /W3 -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /MP /nologo /J /Gy /Gd /showFilenames -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 
+	build c++ flags:  /W3 -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /EHsc  /Gy /MP /nologo /J /Gd /showFilenames /EHsc -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 
+	build link flags: /MACHINE:X64  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221
+	build system: CMake
+[exit 0]
+
+$ blender -b -q --factory-startup --disable-autoexec -t 1 --python-exit-code 1 -P verify.py -- PRESS_02.blend checked.json
+A minimum clearance 0.02652 worst rim 1e-07
+B minimum clearance 0.0011 worst rim 1e-07
+{'frame': 1, 'A': {'visible_gap': 0.627333, 'z_probe': 1.06, 'center': 0.0, 'pin_error': 0.0}, 'B': {'visible_gap': 0.627333, 'z_probe': 1.06, 'center': 0.0, 'pin_error': 0.0}}
+{'frame': 17, 'A': {'visible_gap': 0.218149, 'z_probe': 0.603, 'center': -0.047817, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.171754, 'z_probe': 0.603, 'center': -0.001431, 'pin_error': 1e-07}}
+{'frame': 33, 'A': {'visible_gap': 0.029139, 'z_probe': -0.2, 'center': -0.679095, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.006836, 'z_probe': -0.2, 'center': -0.653442, 'pin_error': 1e-07}}
+{'frame': 37, 'A': {'visible_gap': 0.034432, 'z_probe': -0.2, 'center': -0.680485, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.001546, 'z_probe': -0.2, 'center': -0.647923, 'pin_error': 1e-07}}
+{'frame': 42, 'A': {'visible_gap': 0.035817, 'z_probe': -0.2, 'center': -0.683831, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.00182, 'z_probe': -0.2, 'center': -0.648222, 'pin_error': 1e-07}}
+{'frame': 53, 'A': {'visible_gap': 0.109554, 'z_probe': 0.699927, 'center': 0.162469, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.17494, 'z_probe': 0.699927, 'center': 0.093027, 'pin_error': 1e-07}}
+{'frame': 57, 'A': {'visible_gap': 0.378441, 'z_probe': 1.011785, 'center': 0.200967, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.660016, 'z_probe': 1.011785, 'center': -0.081593, 'pin_error': 1e-07}}
+{'frame': 73, 'A': {'visible_gap': 0.868238, 'z_probe': 1.06, 'center': -0.244309, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.590745, 'z_probe': 1.06, 'center': 0.03695, 'pin_error': 1e-07}}
+{'frame': 96, 'A': {'visible_gap': 0.637422, 'z_probe': 1.06, 'center': -0.006818, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.656282, 'z_probe': 1.06, 'center': -0.029197, 'pin_error': 1e-07}}
+PASS: two baked caches, contact, recovery and rim constraints checked for 96 frames.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+[exit 0]
+
+$ blender -b -q --factory-startup --disable-autoexec -t 1 --python-exit-code 1 -P source/build.py -- PRESS_rebuilt.blend
+A Rim support True 1.0 1.0
+B Rim support True 1.0 1.0
+BAKING
+SAVED PRESS_rebuilt.blend
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+bake: frame 1 :: 96
+bake: frame 2 :: 96
+bake: frame 3 :: 96
+bake: frame 4 :: 96
+bake: frame 5 :: 96
+bake: frame 6 :: 96
+bake: frame 7 :: 96
+bake: frame 8 :: 96
+bake: frame 9 :: 96
+bake: frame 10 :: 96
+bake: frame 11 :: 96
+bake: frame 12 :: 96
+bake: frame 13 :: 96
+bake: frame 14 :: 96
+bake: frame 15 :: 96
+bake: frame 16 :: 96
+bake: frame 17 :: 96
+bake: frame 18 :: 96
+bake: frame 19 :: 96
+bake: frame 20 :: 96
+bake: frame 21 :: 96
+bake: frame 22 :: 96
+bake: frame 23 :: 96
+bake: frame 24 :: 96
+bake: frame 25 :: 96
+bake: frame 26 :: 96
+bake: frame 27 :: 96
+bake: frame 28 :: 96
+bake: frame 29 :: 96
+bake: frame 30 :: 96
+bake: frame 31 :: 96
+bake: frame 32 :: 96
+bake: frame 33 :: 96
+bake: frame 34 :: 96
+bake: frame 35 :: 96
+bake: frame 36 :: 96
+bake: frame 37 :: 96
+bake: frame 38 :: 96
+bake: frame 39 :: 96
+bake: frame 40 :: 96
+bake: frame 41 :: 96
+bake: frame 42 :: 96
+bake: frame 43 :: 96
+bake: frame 44 :: 96
+bake: frame 45 :: 96
+bake: frame 46 :: 96
+bake: frame 47 :: 96
+bake: frame 48 :: 96
+bake: frame 49 :: 96
+bake: frame 50 :: 96
+bake: frame 51 :: 96
+bake: frame 52 :: 96
+bake: frame 53 :: 96
+bake: frame 54 :: 96
+bake: frame 55 :: 96
+bake: frame 56 :: 96
+bake: frame 57 :: 96
+bake: frame 58 :: 96
+bake: frame 59 :: 96
+bake: frame 60 :: 96
+bake: frame 61 :: 96
+bake: frame 62 :: 96
+bake: frame 63 :: 96
+bake: frame 64 :: 96
+bake: frame 65 :: 96
+bake: frame 66 :: 96
+bake: frame 67 :: 96
+bake: frame 68 :: 96
+bake: frame 69 :: 96
+bake: frame 70 :: 96
+bake: frame 71 :: 96
+bake: frame 72 :: 96
+bake: frame 73 :: 96
+bake: frame 74 :: 96
+bake: frame 75 :: 96
+bake: frame 76 :: 96
+bake: frame 77 :: 96
+bake: frame 78 :: 96
+bake: frame 79 :: 96
+bake: frame 80 :: 96
+bake: frame 81 :: 96
+bake: frame 82 :: 96
+bake: frame 83 :: 96
+bake: frame 84 :: 96
+bake: frame 85 :: 96
+bake: frame 86 :: 96
+bake: frame 87 :: 96
+bake: frame 88 :: 96
+bake: frame 89 :: 96
+bake: frame 90 :: 96
+bake: frame 91 :: 96
+bake: frame 92 :: 96
+bake: frame 93 :: 96
+bake: frame 94 :: 96
+bake: frame 95 :: 96
+bake: frame 96 :: 96
+[exit 0]
+
+$ blender -b -q --factory-startup --disable-autoexec -t 1 --python-exit-code 1 -P verify.py -- source/PRESS_rebuilt.blend rebuilt.json
+A minimum clearance 0.02652 worst rim 1e-07
+B minimum clearance 0.0011 worst rim 1e-07
+{'frame': 1, 'A': {'visible_gap': 0.627333, 'z_probe': 1.06, 'center': 0.0, 'pin_error': 0.0}, 'B': {'visible_gap': 0.627333, 'z_probe': 1.06, 'center': 0.0, 'pin_error': 0.0}}
+{'frame': 17, 'A': {'visible_gap': 0.218149, 'z_probe': 0.603, 'center': -0.047817, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.171754, 'z_probe': 0.603, 'center': -0.001431, 'pin_error': 1e-07}}
+{'frame': 33, 'A': {'visible_gap': 0.029139, 'z_probe': -0.2, 'center': -0.679095, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.006836, 'z_probe': -0.2, 'center': -0.653442, 'pin_error': 1e-07}}
+{'frame': 37, 'A': {'visible_gap': 0.034432, 'z_probe': -0.2, 'center': -0.680485, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.001546, 'z_probe': -0.2, 'center': -0.647923, 'pin_error': 1e-07}}
+{'frame': 42, 'A': {'visible_gap': 0.035817, 'z_probe': -0.2, 'center': -0.683831, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.00182, 'z_probe': -0.2, 'center': -0.648222, 'pin_error': 1e-07}}
+{'frame': 53, 'A': {'visible_gap': 0.109554, 'z_probe': 0.699927, 'center': 0.162469, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.17494, 'z_probe': 0.699927, 'center': 0.093027, 'pin_error': 1e-07}}
+{'frame': 57, 'A': {'visible_gap': 0.378441, 'z_probe': 1.011785, 'center': 0.200967, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.660016, 'z_probe': 1.011785, 'center': -0.081593, 'pin_error': 1e-07}}
+{'frame': 73, 'A': {'visible_gap': 0.868238, 'z_probe': 1.06, 'center': -0.244309, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.590745, 'z_probe': 1.06, 'center': 0.03695, 'pin_error': 1e-07}}
+{'frame': 96, 'A': {'visible_gap': 0.637422, 'z_probe': 1.06, 'center': -0.006818, 'pin_error': 1e-07}, 'B': {'visible_gap': 0.656282, 'z_probe': 1.06, 'center': -0.029197, 'pin_error': 1e-07}}
+PASS: two baked caches, contact, recovery and rim constraints checked for 96 frames.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+[exit 0]
+
+$ python --version
+Python 3.12.10
+[exit 0]
+
+$ python -I -B -c "import hashlib,pathlib; files=['response.json','checked.json','rebuilt.json']; h=[hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest() for p in files]; print(*[p+' '+s for p,s in zip(files,h)],sep=chr(10)); assert len(set(h))==1"
+response.json 0446c23e148d62dda85aca1bc7cc2e8ac045f3c190a94fee2ff5f6149965715a
+checked.json 0446c23e148d62dda85aca1bc7cc2e8ac045f3c190a94fee2ff5f6149965715a
+rebuilt.json 0446c23e148d62dda85aca1bc7cc2e8ac045f3c190a94fee2ff5f6149965715a
+[exit 0]
+
+$ ffprobe -v error -show_entries program_version=version -of default=nw=1
+version=9.0.2-full_build-www.gyan.dev
+[exit 0]
+
+$ ffprobe -v error -count_frames -show_entries stream=codec_name,codec_type,width,height,avg_frame_rate,nb_read_frames,duration -of default=nw=1 PRESS_motion.mp4
+codec_name=h264
+codec_type=video
+width=960
+height=600
+avg_frame_rate=24/1
+duration=4.000000
+nb_read_frames=96
+[exit 0]
+
+$ ffmpeg -nostdin -v error -xerror -i PRESS_motion.mp4 -f null -
+
+[exit 0]
+
+$ ffmpeg -nostdin -v error -xerror -i 01-Compare.png -f null -
+
+[exit 0]
+
+$ ffmpeg -nostdin -v error -xerror -i 37-Compare.png -f null -
+
+[exit 0]
+
+$ ffmpeg -nostdin -v error -xerror -i 37-Detail.png -f null -
+
+[exit 0]
+
+$ ffmpeg -nostdin -v error -xerror -i 57-Profile.png -f null -
+
+[exit 0]
